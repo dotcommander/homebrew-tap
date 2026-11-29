@@ -1,8 +1,8 @@
 class Pan < Formula
   desc "Repository evidence and guarded improvement workflows for coding agents"
   homepage "https://github.com/dotcommander/pan"
-  url "https://github.com/dotcommander/pan/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "f1da5ed8c85bd55a694820790698d6ccf7b0326a8cf27c9ddb50654ffc780f94"
+  url "https://github.com/dotcommander/pan/archive/refs/tags/v0.10.1.tar.gz"
+  sha256 "0c642beef40ffb87ad18e8221ebadb95ca4e9465185e84f3eb2dd00be0dc9264"
   license "MIT"
   head "https://github.com/dotcommander/pan.git", branch: "main"
 
