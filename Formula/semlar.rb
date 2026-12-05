@@ -1,15 +1,17 @@
 class Semlar < Formula
   desc "Search code and documents with cited source excerpts"
   homepage "https://github.com/dotcommander/semlar"
-  url "https://github.com/dotcommander/semlar/releases/download/v0.9.0/semlar-0.9.0-macos-aarch64.tar.gz"
-  sha256 "b9409717f00495fdac8fedc3b5ad6aef60c9bd83edc4510058a6ccddd2ccad90"
+  url "https://github.com/dotcommander/semlar.git",
+      tag: "v0.10.0",
+      revision: "90f2fc73fd3252521912a8fd9b1eae47f751dd67"
   license "MIT"
 
+  depends_on "rust" => :build
   depends_on arch: :arm64
   depends_on :macos
 
   def install
-    bin.install "semlar"
+    system "cargo", "install", "--bin", "semlar", *std_cargo_args
   end
 
   test do
