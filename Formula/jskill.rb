@@ -3,10 +3,10 @@ class Jskill < Formula
   homepage "https://github.com/dotcommander/jskill"
   # Defer the credential until download so formula metadata never contains it.
   token_var = ENV.key?("HOMEBREW_JSKILL_GITHUB_TOKEN") ? "HOMEBREW_JSKILL_GITHUB_TOKEN" : "HOMEBREW_GITHUB_API_TOKEN"
-  url "https://codeload.github.com/dotcommander/jskill/legacy.tar.gz/c576485c08a016857dc6e79719cbed1332dcfdbf",
+  url "https://codeload.github.com/dotcommander/jskill/legacy.tar.gz/b9129a34837d25316220e1b65503f957d526ee92",
       headers: ["Authorization: Bearer {{HOMEBREW_DEFERRED_ENV:#{token_var}}}"]
-  version "0.12.1"
-  sha256 "640c7253f4af166e8375dba0424e766ebc684820d76d3acb16f0b92fc8c61c92"
+  version "0.12.2"
+  sha256 "f0337e001da65eac602789c90d2245f3c91f39a24598c4a2ef27641bbc86f62f"
   head "https://github.com/dotcommander/jskill.git", branch: "main"
   depends_on "go" => :build
 
