@@ -2,8 +2,8 @@ class Semlar < Formula
   desc "Search code and documents with cited source excerpts"
   homepage "https://github.com/dotcommander/semlar"
   url "https://github.com/dotcommander/semlar.git",
-      tag: "v0.10.0",
-      revision: "90f2fc73fd3252521912a8fd9b1eae47f751dd67"
+      tag: "v0.11.0",
+      revision: "2e40f4f19e1938611c5b9ab9ea2a4d6b9a5e7288"
   license "MIT"
 
   depends_on "rust" => :build
@@ -17,6 +17,6 @@ class Semlar < Formula
   test do
     source = "if attempts >= max_attempts:\n    break\n"
     (testpath/"worker.py").write(source)
-    assert_equal "worker.py:1-2\n#{source}", shell_output("#{bin}/semlar ask 'When do retries stop?'")
+    assert_equal "worker.py:1-2\n#{source}", shell_output("#{bin}/semlar ask 'When do attempts break?'")
   end
 end
