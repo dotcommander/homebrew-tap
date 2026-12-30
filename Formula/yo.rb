@@ -3,10 +3,10 @@ class Yo < Formula
   homepage "https://github.com/dotcommander/yo"
   # Defer the credential until download so formula metadata never contains it.
   token_var = ENV.key?("HOMEBREW_YO_GITHUB_TOKEN") ? "HOMEBREW_YO_GITHUB_TOKEN" : "HOMEBREW_GITHUB_API_TOKEN"
-  url "https://codeload.github.com/dotcommander/yo/legacy.tar.gz/a3b385d0e19bcb999f3d6c83bb0587aae6015afb",
+  url "https://codeload.github.com/dotcommander/yo/legacy.tar.gz/84c1d55cf0b5deeefbe6d718e77ddd980550d44b",
       headers: ["Authorization: Bearer {{HOMEBREW_DEFERRED_ENV:#{token_var}}}"]
-  version "0.4.0"
-  sha256 "7445cdfa6f0ee8b71e610c72f64ece1a8e31b6610eb81d106a5b8c3622f6dc0e"
+  version "0.5.0"
+  sha256 "b950d0a16354b6296bbe6da80a2ba165271d200dd668835b3be32cee5c018672"
   head "https://github.com/dotcommander/yo.git", branch: "main"
 
   depends_on "go" => :build
